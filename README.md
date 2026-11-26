@@ -2,7 +2,7 @@
 
 A script launcher panel for After Effects, Premiere Pro, Photoshop and Illustrator.
 
-<img width="1663" height="566" alt="image" src="https://github.com/user-attachments/assets/c82f3ecd-6549-4a6b-bc59-b681da8498c0" />
+<img width="1801" height="950" alt="image" src="https://github.com/user-attachments/assets/9ff8e215-50a5-4c73-aab2-a15fac3bd04b" />
 
 
 After Effects has KBar; the rest of the Adobe suite has nothing comparable, so a script you wrote for Photoshop or Illustrator stays buried in a menu. Flexio is one launcher that runs natively on all four hosts and knows which one it is in.
